@@ -1,0 +1,7 @@
+pymupdf
+language-tool-python
+langdetect
+pywin32
+# Optional, for better Korean checks (not required in initial prototype):
+# py-hanspell
+# For GUI: tkinter is built-in on Windows
